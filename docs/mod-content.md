@@ -54,7 +54,7 @@ Most European and Middle Eastern cultures stay vanilla. New cultures appear only
 | Marcher | Central European | Grail Marches (Hungary, N. Balkans, Friuli) | *(invented)* | Created by Resettlement of corrupted land after 1429 |
 | Corsair | Infernal maritime | Gibraltar, Heretic Atlantic ports | *(invented)* | Appears with the Heretic Admiralty in 1666 |
 | Legionnaire | Infernal | Heretic Levant | *(invented, canon "citizens of the damned")* | Converted Levantine pops of the Heretic domains |
-| Fianna | Gaelic | Éire | *(canon: the Fianna resistance)* | Event culture for Irish resistance after 1807; militia bonuses |
+| Fianna | Gaelic | Éire | *(canon: the Fianna, banned until Queen Brigid lifts the ban after 1890)* | Outlawed bands only before 1837: no state-backed culture or units in the game window; Irish resistance in 1807–1837 is the crown's army under King Niall |
 | Varangian Remnant | Norse-Greek | New Antioch | *(canon: last of the Varangian Guard serve in New Antioch)* | Small pop group released after the fall of Constantinople |
 | Mamluk Faris | Egyptian | Egypt, later the High Atlas | *(canon: Mamluk exiles after Egypt's fall)* | Starts as the Mamluk ruling class; becomes a desert culture only if Egypt falls |
 
@@ -97,10 +97,10 @@ Infernal religions cannot be converted to by missionaries; they spread through C
 | Religion | Patron | Source | Key mechanics |
 | --- | --- | --- | --- |
 | Heretic Legion faith | The ruling Head of the Serpent | *(canon)* | State faith of the Templar Heretics and Heretic domains; ritual sacrifice gives manpower and morale at the cost of pops |
-| Court of the Seven-Headed Serpent | Seven archdevils, one per Sin | *(canon: Hell's War Council)* | Every 25–40 years a vote picks the ruling Head (Wrath, Envy, Lust, Pride, Sloth, Gluttony, Greed); each Head gives all Infernal countries a different bonus. Greed (Mammon) never loses his seat *(canon)* |
-| Cult of the Black Grail | Beelzebub | *(canon)* | Spreads by plague and Corruption only; Thralls instead of normal pops; refuses the Court (Gluttony seat stays empty *(canon)*) |
+| Court of the Seven-Headed Serpent | Seven archdevils, one per Sin | *(canon: Hell's War Council)* | Every 25–40 years a vote picks the ruling Head *(invented: canon's Council votes on each matter and has no ruling Head; Pride's raised throne, held by Eligos, is the nearest canon lead seat)* (Wrath, Envy, Lust, Pride, Sloth, Gluttony, Greed); each Head gives all Infernal countries a different bonus. Greed (Mammon) never loses his seat *(canon)* |
+| Cult of the Black Grail | Beelzebub | *(canon)* | Spreads by plague and Corruption only; Thralls instead of normal pops; refuses the Court; Beelzebub gave up Gluttony's seat, which Bael now holds *(canon: Seven Heads annal)* |
 | Cult of Mammon (Ten Golden Horns) | Mammon | *(canon)* | Spreads through debt in trade cities; hidden until revealed; contract-bound pops rise as ghouls when the cult strikes |
-| Path of the Beast | The Beast | *(canon: Book XIV)* | Pagan-like faith of fallen northern and Irish pops; spreads near Hellmouths |
+| Path of the Beast | The Beast | *(canon: Book XIV; Path of the Beast annal)* | Pagan-like faith of fallen northern and Irish pops; spreads near Hellmouths. Canon seeds it in Éire (fomorians), Livonia (werewolves) and India (rākṣasa), and it stirs in Ireland in the decades before 1807 |
 
 ---
 

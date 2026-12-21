@@ -30,7 +30,7 @@ EU5's six ages map cleanly onto the phases below:
 
 Lore fidelity is a hard requirement: canon dates and outcomes below are fixed, and anything not in canon is marked *(invented)* in this doc so it can be swapped out if the setting later fills the gap.
 
-Canon timeline inside and around the game window. Checked on Oct 17, 2026 against the official Digital Rulebook timeline and the lore annals on trenchcrusade.com (see **Lore check** at the end for what changed and where each fact comes from):
+Canon timeline inside and around the game window. Checked on Oct 17, 2026 against the official Digital Rulebook timeline and the lore annals on trenchcrusade.com, and rechecked on Dec 21, 2026 (the 1.1 digital rulebook has no timeline, so the Dec 21 rows rest on Trench Companion's copy of the rulebook timeline; see **Lore check** at the end for what changed and where each fact comes from):
 
 | Year | Event |
 | --- | --- |
@@ -38,9 +38,13 @@ Canon timeline inside and around the game window. Checked on Oct 17, 2026 agains
 | 1099 | First Crusade takes Jerusalem; the Templars commit the Act of Ultimate Heresy; the Gate of Hell opens and Jerusalem is destroyed |
 | 1101 | Year of Three Battles: Heretics, reinforced by the Third Circle of Hell, conquer the Levant. The Fatimid Caliph dies fighting them; the Mamluks seize Egypt soon after |
 | 1102 | Antioch fortified, becomes the centre of resistance |
-| 1109 | The Great Sultanate of the Invincible Iron Wall of the Two Horns That Pierce the Sky forms, uniting the Islamic factions behind the Iron Wall |
+| 1106 | Cobar becomes the first Tyrant of the Sixty-six |
+| 1109 | The Great Sultanate of the Invincible Iron Wall of the Two Horns That Pierce the Sky forms, uniting the Islamic factions; the Great Iron Wall of Iskandar is rebuilt against the Heretics (it stood before) |
+| 1117 | The Seventeen Martyrs go down into Hell to convert the Heretics and are entombed in burning altars |
 | 1165 | The Old Man of the Mountain and his Hashashins hold Alamut; its siege lasts hundreds of years and it still stands |
-| 1215–1306 | Wars of Triclavianism split the Church; the first papal "sacred processions" of refugees date from them. *(invented)*: the Latin states of Greece are carved out of Byzantium in these wars, not in a 1204 crusade |
+| 1215–1306 | Wars of Triclavianism split the Church while the Heretic domains expand; the first papal "sacred processions" of refugees date from them. *(invented)*: the Latin states of Greece are carved out of Byzantium in these wars, not in a 1204 crusade |
+| 1272 | Nineveh Novus, a sorcerers' city under ruins northwest of Aleppo, is burned for seventy-two days by Heaven and Hell together |
+| 1312 | The first Communicants are made (their maker's name is redacted), stabilising the front |
 | 1346–1353 | Beelzebub unleashes the Black Grail; the Corpse Wars begin |
 | 1418 (821 AH) | Sultan Bayezid III commissions the Brazen Bull as living field artillery |
 | 1429 | Jeanne d'Arc leads the combined forces of the Church at the Battle of Valence, destroys Grail Hegemon Yersinia Rex and drives the Black Grail from mainland Europe, ending the Corpse Wars. The surviving Grail priests storm Avignon the same year |
@@ -48,22 +52,26 @@ Canon timeline inside and around the game window. Checked on Oct 17, 2026 agains
 | 1503 | War Prophet Angelos, guided by Saint Eligius, discovers the formula for Orichalcum Steel |
 | 1545 | A mysterious demonic weapon destroys Antioch; the garrison holds the crater |
 | c. 1545–1573 | Constantinople falls to the legions of Kimaris, Marquis of Hell |
+| 16th century | The Iron Sultanate's alchemagi hire Alamut's Secret Knives to steal the secret of orichalcum from Velehrad, a fortress-monastery; from it they cast the cannon Sayf Allah, the Sword of God, which the Sultan gives to the Duke of Antioch (no years given) |
 | 1559 | Sword Congress of Vienna orders Antioch rebuilt and fortified, funded by a yearly tithe from every Faithful nation |
 | 1573 | After Byzantium's destruction, the Sacred Order of the Dragon halts the Infernal advance; a million Heretics impaled in the hills of Wallachia |
+| 1588 | The Unified Church compiles the New Orthodox Syncretic Bible |
 | 1595 | Walls of New Antioch completed |
 | 1666 | Year of Six Woes: the Heretic Fleet captures Gibraltar, which becomes the Sea Fortress |
 | 1670 | England begins the Fortress of the White Cliffs of Dover |
+| 1673 | Upper Westphalia raises so many regiments that no one under sixty is left to work; within a decade its lands are absorbed by neighbouring provinces |
 | 1703 | A small force of Hebrew Knights destroys the Templar stronghold at Acre |
 | 1721 | Third Siege of New Antioch lifted by Sultan Ibrahim's army, Tughlaq warriors and a Papal relief fleet |
+| 1789 | A Heretic fleet invades the Scottish Highlands; decades of guerrilla war devastate the Scots |
 | 1805 | Battle of the Bloodied Cliffs: High Captain Ranga's Heretic fleet defeats England; the Prince of Wales changes sides mid-battle; Nelson dies covering the retreat and takes the Heretic flagship *Great Red Dragon* down with him |
-| 1807 | The Heretic Basilisk Fleet invades Éire; High King Muiredach is slain at Waterford |
+| 1807 | The Heretic Basilisk Fleet invades Éire, landing at Baile Átha Cliath (Dublin); High King Muiredach is slain at Waterford, and King Niall moves the capital inland to Cill Chainnigh (Kilkenny) |
 | 1809 | Domus Demetrius ("the Body Barn") built in the Amanus Mountains to process the Faithful dead |
 
 Canon geography that constrains the map:
 
 - **The Levant is Hell's.** Jerusalem is a destroyed city around the Gate ("Jerusalem-that-was"); the Heretics have held the Levant since 1101, and the Templars hold Acre until 1703. Ekron, near the coast, is Beelzebub's city, rebuilt by the Order of the Fly once the Grail is loosed. Hell's earthly holdings are split into **sixty-six domains** ruled by Heretic warlords, not one state.
 - **Antioch is the Faithful's bastion** from 1102 until 1545, and New Antioch is the same city rebuilt, not a new site. A Templar fortress (pre-Heresy) stood in the nearby Amanus Mountains.
-- **The Iron Sultanate lies behind the Iron Wall.** The Wall is anchored on the Taurus in the north and the Zagros in the east and runs across the Syrian plain to the Gulf. The site places the Sultan's court at **New Damascus** (Cairo's counterpart in diplomacy), with Baghdad's House of Wisdom inside the Wall; the ruler is styled Padishah of Rûm, and the Wall "manifested in the lands ruled by the Sultan of Rûm". Damascus is therefore Sultanate, not Heretic Levant.
+- **The Iron Sultanate lies behind the Iron Wall.** The Wall is anchored on the Taurus in the north and the Zagros in the east, with four Great Gates at the cardinal points (Iron Wall annal); its run across the Syrian plain to the Gulf is not in the current annals (Dec 21), so it needs a source or a fan-sourced mark. Canon says the Wall has never been brought down and its gates have never fallen. The site places the Sultan's court at **New Damascus** (Cairo's counterpart in diplomacy), with Baghdad's House of Wisdom inside the Wall; the ruler is styled Padishah of Rûm, and the Wall "manifested in the lands ruled by the Sultan of Rûm". Damascus is therefore Sultanate, not Heretic Levant; the Lions of Jabir annal puts the alchemists' laboratories beneath "the golden gardens of Damascus" in the present day, and no annal says Damascus fell.
 - **Alamut lies outside the Wall**, near the Caspian, surrounded by Hell-held land and flanked by the Wall to east and west; the Sultanate protects it indirectly.
 - **Egypt is a Mamluk Sultanate and stays Faithful** until 1276 AH (≈1859–60), when Mammon's cult of the Ten Golden Horns betrays it from within. For the whole game window it is an independent Muslim power that never accepts the Iron Sultanate's suzerainty and holds the Sinai line (victory at Bir al-Abed).
 - **Avignon is the Black Grail's seat in Europe from 1429**, under a traitor cardinal who made himself Antipope; the Church contains it rather than retaking it.
@@ -71,15 +79,15 @@ Canon geography that constrains the map:
 - **The North has its own Hellmouth** on the Kola Peninsula (Ziminiar), opposed by the Kalmar Union, the Northern knightly orders and the Tsardom of Novgorod.
 - **By 1914** fan sources say Hell holds the Middle East, North Africa, Anatolia, the Caucasus and the Balkans, with footholds in Northern Italy, Gibraltar, Córdoba, Avignon and Finland; the official site confirms Egypt (Domains of Mammon), Avignon, Gibraltar and Rijeka (1872 landing). The mod's 1337–1837 arc should trend toward that map, not away from it.
 
-Canon gaps the mod fills *(invented)*: where the Latin states of 1337 Greece came from (no Fourth Crusade or sack of Constantinople in 1204: canon's timeline has none, and after 1099 a crusade against Christian Constantinople makes no sense; the Latin side carved Achaea, Catalan Athens, Naxos, Negroponte, Venetian Crete and the Latin remnant in Thrace out of Byzantium during the Wars of Triclavianism, 1215–1306, so vanilla's 1337 map stands); what Triclavianism actually teaches and who won its wars; who rules Anatolia in 1337; the six individual woes of 1666; anything about Joan's fate after 1429; when Paladin Engelier killed the other Grail Hegemon.
+Canon gaps the mod fills *(invented)*: where the Latin states of 1337 Greece came from (no Fourth Crusade or sack of Constantinople in 1204: canon's timeline has none, and after 1099 a crusade against Christian Constantinople makes no sense; the Latin side carved Achaea, Catalan Athens, Naxos, Negroponte, Venetian Crete and the Latin remnant in Thrace out of Byzantium during the Wars of Triclavianism, 1215–1306, so vanilla's 1337 map stands); what Triclavianism actually teaches and who won its wars (canon now fixes the end point: by 1588 the Unified Church compiles one Bible); who rules Anatolia in 1337; the six individual woes of 1666; anything about Joan's fate after 1429; when Paladin Engelier killed the other Grail Hegemon.
 
-Canon inconsistencies to be aware of: the Ekron annal dates the Grail's release to 1436 (almost certainly a typo for 1346), and the Missionaries annal says Valence ended "sixty-six years" of war, which would start the Corpse Wars around 1363 rather than 1346. The mod follows the rulebook timeline (1346) and can treat 1346–1362 as the plague and 1363–1429 as open war.
+Canon inconsistencies to be aware of: the Ekron annal dates the Grail's release to 1436 (almost certainly a typo for 1346), and the Missionaries annal says Valence ended "sixty-six years" of war, which would start the Corpse Wars around 1363 rather than 1346. The mod follows the rulebook timeline (1346) and can treat 1346–1362 as the plague and 1363–1429 as open war. The Court annal calls Gluttony's throne vacant, while the newer Seven Heads annal gives it to Bael after Beelzebub abdicated; the mod follows the Seven Heads annal. The Alamut annal names "Abaddon, Prince of Wrath", while the Seven Heads annal gives Wrath to Apollyon, Lady of Locusts (the same biblical figure); the mod uses Apollyon.
 
 ## Pre-start: Wars of Triclavianism (1215–1306)
 
 The Triclavian schism ended 31 years before game start, so it lives in the setup: split religions, scarred borders and grudges baked into opinions.
 
-Canon only says the wars split the Church and killed millions. Backstory *(invented)*: the Church split over whether Christ was nailed with three nails (Triclavian) or four, a dispute that became a question of which relics and rites could hold back Hell. The Triclavians won militarily but never fully absorbed the losers.
+Canon only says the wars split the Church and killed millions. Backstory *(invented)*: the Church split over whether Christ was nailed with three nails (Triclavian) or four, a dispute that became a question of which relics and rites could hold back Hell. The Triclavians won militarily but never fully absorbed the losers. Canon has a Unified Church by 1588 (the New Orthodox Syncretic Bible), so the split should end by then.
 
 What this sets up at 1337:
 
@@ -143,6 +151,7 @@ This age is an arms race: whoever masters Orichalcum Steel first gets an edge, a
 **1503, Orichalcum Steel.** Canon makes it a formula, discovered by War Prophet Angelos guided by Saint Eligius, not an ore, so it is an advance rather than a mined resource. Canon also mentions orichalcum alloys sold by the Franks to Mamluk Egypt centuries earlier, and later says England's "reserves of Orichalcum" ran out, so a rare orichalcum trade good can exist before 1503, with the formula turning it into a mass-producible steel.
 
 - Advance: Orichalcum armour, artillery and fortifications; the canon property is resistance to missile weapons, so the main effect is a defence bonus against ranged and artillery damage.
+- Canon (Sword of God annal): the secret was kept at Velehrad, a fortress-monastery in Moravia, and Alamut's Secret Knives stole it for the Sultanate; the Sultanate's cannon Sayf Allah came of it and was given to the Duke of Antioch.
 - Discovery event: Angelos appears as a character for the most advanced Faithful country; others spread the formula via neighbours, trade or espionage, like vanilla institution spread.
 - Burghers estate gains the Forge Guilds privilege line; refusing it caps your steel output.
 
@@ -195,14 +204,14 @@ With Gibraltar lost, the war goes oceanic: Heretic fleets raid the Atlantic and 
 - Retaking Gibraltar is a Curia-backed holy war goal; while it stays lost, Mediterranean-Atlantic trade suffers a heavy toll. Canon still has Gibraltar Heretic in 1914, so the AI never pushes for it and a player win is a deliberate divergence.
 - Heresy spreads to colonies via ships, giving New World conversion a dark twin.
 
-**1780–1805, the build-up.** England becomes the leading naval power against the Admiralty. Event chain introduces Admiral Horatio Nelson as a unique admiral.
+**1780–1805, the build-up.** England becomes the leading naval power against the Admiralty. Event chain introduces Admiral Horatio Nelson as a unique admiral. 1789 (canon): a Heretic fleet invades the Scottish Highlands, and decades of guerrilla war devastate the Scots; script it as an Admiralty beachhead in the Highlands and a long guerrilla situation for Scotland's ruler, still open in 1837.
 
 **1805, the Battle of the Bloodied Cliffs.** A scripted fleet engagement off the English coast against High Captain Ranga's Heretic fleet.
 
 - Canon outcome: the Prince of Wales betrays England and switches sides mid-battle; Nelson's rearguard and the sacrifice of HMS *Bellerophon* save the remnant, which limps into Portsmouth; Nelson dies but sinks Ranga's flagship *Great Red Dragon*, so an immediate invasion of Britain is averted. Afterwards England loses its overseas territories and Heretic raids hit the English coast. Script: a Prince of Wales defection event (heir turns traitor, takes ships), then large losses of ships, naval tradition and overseas subjects, plus a long Coastal Raids situation. Canon later builds the Moving Fortress of Britannia (1907) as the answer, so a post-1805 English recovery project fits the trend.
 - Players can prepare: enough ships, Orichalcum-armoured hulls and a high-skill admiral turn defeat into a costly draw that keeps Nelson alive. This is a deliberate divergence from canon, available only to a human England.
 
-**1806–1837, the Last Trenches.** 1807: the Heretic Basilisk Fleet invades Éire and High King Muiredach is slain at Waterford (canon), so Ireland should be a united High Kingdom by then. Canon continues the war for decades (the fall of Gaillimh/Galway, Irish resistance under the Fianna, an Irish Hellgate) and ends it in a Heretic defeat when the Irish Hellgate collapses and the fleet retreats to Gibraltar, so the Éire war should still be open in 1837. Endgame crisis. Victory conditions by bloc: Christendom holds New Antioch and keeps the Heretics off the European mainland; the Sultanate holds the Iron Wall; heretics or the Grail control a set share of Europe's coasts.
+**1806–1837, the Last Trenches.** 1807: the Heretic Basilisk Fleet invades Éire, lands at Baile Átha Cliath (Dublin), and High King Muiredach is slain at Waterford (canon), so Ireland should be a united High Kingdom by then; King Niall moves the capital inland to Cill Chainnigh (Kilkenny). Canon continues the war for decades (Sea Lord Zacchur, a follower of Focalor, takes the coastal cities, Gaillimh/Galway among them, and opens the Irish Hellgate at Lake Poll an Ifrinn by blood sacrifice; half the people of Éire die). The Fianna stay banned until Queen Brigid lifts the ban after 1890, so they play no lawful part before 1837. Canon ends the war in 1892 with a Heretic defeat, when the Irish Hellgate collapses and the fleet retreats to Gibraltar, so the Éire war should still be open in 1837. Endgame crisis. Victory conditions by bloc: Christendom holds New Antioch and keeps the Heretics off the European mainland; the Sultanate holds the Iron Wall; heretics or the Grail control a set share of Europe's coasts.
 
 ## Map redraw
 
@@ -224,7 +233,7 @@ Keep the vanilla geography and location grid; change the map through ownership, 
 | Languedoc, Lombardy | Triclavian war scars: low prosperity, ruined buildings | Pre-start |
 | Gibraltar strait | Strategic sea zone with a passage toll; flips to the Heretics in 1666 | Phase 4–5 |
 | Argos | Destroyed by God in 1477 | Phase 3 |
-| Hell-gates | Off-map or impassable portal locations (Jerusalem; others *(invented)*) | Grail and demon spawns |
+| Hell-gates | Off-map or impassable portal locations (Jerusalem; the Hellmouth of the North on Kola; Lake Poll an Ifrinn in Éire, opened during the 1807 war; others *(invented)*) | Grail and demon spawns |
 
 New modifiers:
 
@@ -279,7 +288,7 @@ Religion carries most of the setting; cultures change only where the war created
 | Sultanate Islam | Islamic | Alchemy and engineering bonuses, uneasy alliance with Christendom |
 | Heretic Legion faith | Infernal | State faith of the Templar Heretics; the Templars' Act of Ultimate Heresy |
 | Cult of the Black Grail | Infernal | Beelzebub's faith; spreads by plague and Corruption, not missionaries |
-| Court of the Seven-Headed Serpent | Infernal | The seven deadly sins; spreads through ports and secret lodges; Heretic Admiralty state faith. Canon: the Court is Hell's War Council in the Iron City of Dis, seven archdevils (one per Sin) voting by majority and constantly deposed; only Mammon (Greed) has held his seat for the whole war, and Beelzebub leaves Gluttony's seat empty. Model a rotating "ruling Head" that changes Heretic bonuses every few decades |
+| Court of the Seven-Headed Serpent | Infernal | The seven deadly sins; spreads through ports and secret lodges; Heretic Admiralty state faith. Canon: the Court is Hell's War Council in the Iron City of Dis, seven archdevils (one per Sin) voting by majority and constantly deposed; only Mammon (Greed) has held his seat for the whole war, Pride's throne (Eligos) stands highest, and Beelzebub gave up Gluttony's seat, which Bael now holds. Model a rotating "ruling Head" that changes Heretic bonuses every few decades *(invented: canon has no ruling Head)*. Canon's Atlantic, Arabian Sea and Indian Ocean raiding fleets are Mammon's, so the Admiralty's school should be Mammon's |
 | Nizari Isma'ili | Islamic | Alamut's faith; Sultanate ulema consider it heretical, which explains Alamut being outside the Wall |
 
 **New cultures** *(all invented)*
@@ -588,3 +597,35 @@ Annals read in full: Yersinia Rex, Paladin, the Cult of the Black Grail, Heralds
 
 Still open against canon: Ireland is not a united High Kingdom by 1807; the Delhi Sultanate is not kept alive to 1721.
 - Northern Arabia (community feedback, trimmed by the user): canon's Iron Wall fixes the Sultanate's western and northern borders as in 1914. At game start the Sultanate gets the Ha'il area (Ha'il, Jawf, Sirhan, the Nafud), the desert joining the Syrian plain, plus the Wadi al-Batin province (Hafar al-Batin to Kazimah on the Gulf) for a clean border. The Hejaz, the Najd and al-Ahsa keep their 1337 holders (user decision); inland Yemen was dropped too, since without the Najd it would be a cut-off exclave. Arabia lies behind the Wall, so it gets no Iron Wall modifier. The same feedback confirmed what was already in place: Alamut as a semi-independent fortress since 1165 (NIZ at Rudbar), Constantinople falling after Antioch's 1545 destruction (1572), Egypt standing past 1837 (canon fall 1859). Anatolia "is up to you" in the feedback, so the user's split stays.
+
+## Lore check (Dec 21, 2026)
+
+Checked every row of this doc and `mod-content.md` against the 83 lore annals on trenchcrusade.com (80 on Oct 18; the newest four are Leper-Pilgrims of the Sacred Affliction, Heretic Raiders, Prussian Yeomen and The Sword of God) and the 1.1 digital rulebook (Dec 9, 2026). The Sept 2026 Digital Rulebook is no longer offered, and the 1.1 digital rulebook has no timeline, so the dated rows added here rest on Trench Companion's copy of the rulebook timeline ("The World in Flames"), a secondary source. Not read: the printed 1.1 book's expanded lore (it adds a Principality of Kyiv write-up) and the Dec 2026 faction compendiums (image-only PDFs).
+
+**Fixed in this doc and `mod-content.md`** (text only):
+
+| Row | Canon | Source | Change |
+|---|---|---|---|
+| Gluttony's seat called empty (`mod-content.md` Black Grail row; Court row in Cultures and religions) | Bael holds it since Beelzebub abdicated; the Court annal still says vacant | Seven Heads annal; Court annal | Now Bael's; the two annals' disagreement is listed under canon inconsistencies. The Oct 18 part 1 row above still says "empty" and is superseded |
+| Fianna as Irish resistance after 1807 (`mod-content.md` Cultures; Phase 5) | Banned until Queen Brigid lifts the ban after 1890; they sink Zacchur's flagship in 1892 | 1807 Invasion of Éire annal; timeline 1892 | Outlawed bands only before 1837 |
+| Ruling Head of the Court (`mod-content.md` Religions) | No ruling Head; majority vote on each matter; Pride's throne stands highest (Eligos) | Court annal; Seven Heads annal | Marked *(invented)* |
+| Wall "fortified since 1109" | The Wall of Iskandar is rebuilt in 1109: it stood before | Timeline 1109 | Timeline row reworded |
+| Wall "across the Syrian plain to the Gulf" | The Wall annal names only the Taurus and Zagros anchors and four Great Gates | Iron Wall annal | Flagged as needing a source |
+| Path of the Beast "spreads near Hellmouths" | Seeded in Éire, Livonia and India; stirs in Ireland before 1807 | Path of the Beast annal; 1807 Invasion of Éire annal | Added to the row |
+| Canon timeline | Missing rows | Timeline; annals | Added 1106, 1117, 1272, 1312, 16th-century Velehrad theft and Sword of God, 1588, 1673, 1789; 1215–1306, 1109 and 1807 reworded |
+
+**Proposed** (the built script is not in this repository, so these need a script change and a decision):
+
+| Row | Canon | Source | Proposal |
+|---|---|---|---|
+| Basilisk Fleet in Éire (1807): Waterford becomes the beachhead | Landing at Baile Átha Cliath (Dublin); coastal cities fall (Dublin, Loch Garman, Dún Canann, Cluain Meala, Luimneach, Gaillimh); capital to Cill Chainnigh; Hellgate at Lake Poll an Ifrinn; half of Éire dies | 1807 Invasion of Éire annal | Beachhead at Dublin; Muiredach still dies at Waterford; Niall moves the capital to Kilkenny; the other coastal cities fall over the decades on Hell's clock; open the Hellgate at Poll an Ifrinn; name the commander Zacchur |
+| The Iron Wall as a building (segments breached when unpaid); The unfinished Wall (gaps in 1337); Oct 18 part 4 verdict "Fits" | The Wall has never been brought down; cracks seal themselves with molten metal; enemies who crossed were always driven back | Iron Wall annal | Keep costs and raids, but frame a gap as an unmanned stretch and an unpaid year as undermanned, not breached. Verdict revised to *(invented)* |
+| Damascus in ruins from 1337; Oct 18 part 4 verdict "Fits, and closely" | Present-day laboratories under "the golden gardens of Damascus"; no annal says the city fell | Lions of Jabir annal; Mamluk Faris annal | Keep as a user decision, marked *(invented)*; give Retake Damascus an AI fallback date so Damascus is the Sultanate's again well before 1914 |
+| Slice 3: 1503 Orichalcum to France *(invented)*, spreading to Muslim neighbours by border | The secret is kept at Velehrad (Moravia); Alamut's Secret Knives steal it for the Sultanate | Sword of God annal | Discovery to Velehrad's owner; the Sultanate gets it by a theft event, then gives Sayf Allah to the Duke of Antioch (years *(invented)*) |
+| Heretic Admiralty's faith (Court of the Serpent) | Mammon keeps the raiding fleets on the Atlantic, the Arabian Sea and the Indian Ocean; Wrath's Mediterranean fleet is under High Captain Marduk | Heretic Captains annal | Give the Admiralty Mammon's school |
+| Triclavian Orthodoxy and the Quadriclavian Remnant | A Unified Church by 1588 | Timeline 1588 | A 1588 reunion event folding the Remnant into the main faith |
+| Kyivan Rus (from 1360) | The 1908 coalition names the Principality of Kyiv; the printed 1.1 book has its write-up | Hakkapeliitta annal | Consider Principality of Kyiv as the name; check the printed book first |
+| Missing events | 1789 Highlands invasion; 1312 Communicants; 1272 Nineveh Novus; 1673 Upper Westphalia | Timeline; Nineveh Novus and Prussian Yeomen annals | 1789 as a Phase 5 event; Communicants as a 1337 setup modifier or unit for Antioch; Nineveh Novus as a ruins modifier northwest of Aleppo; Upper Westphalia as flavour |
+| 1809 Domus Demetrius | Built over a Templar fortress, itself on a Byzantine fortress the Seljuks razed | Domus Demetrius annal | In the canon table but no event yet |
+
+Rechecked and unchanged: 1099, 1101, 1102, 1106, 1165, 1346–1353, 1418 (Bayezid III, 821 AH), 1429, 1477, 1503, 1545, 1559, 1573, 1595, 1666, 1670, 1703, 1721, 1805, 1807, 1809; Egypt's fall in 1276 AH; Alamut outside the Wall; seventy-seven towers and eight sieges; Abyssinia at the Sword Congress; the Prince of Wales, *Bellerophon* and *Great Red Dragon*. The 1.1 rulebook's Lords of the Sixty-Six fit the split Heretic Levant.
